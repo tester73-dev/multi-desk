@@ -1,0 +1,6 @@
+53a1d8f11c3d797fe7b25c076869fd7aa5591efcb798d6b9cf7ecbc44ca41a57  MultiDesk-Setup-3.6.5.exe
+0de780f0949956fe78252fa074b0951eb2ca9a839e84c7f3814bf955308cd211  MultiDesk-FullKVM-Setup-3.6.5.exe
+012ca963df8092427903ab00c6ab05d01ac15dee1b9984fa5ec535ed78b4423b  MultiDesk-Portable-3.6.5.exe
+f0496c20ff9ea3a6bb7c2927a9d4b83ede92f1e97192afb8c0e0f98d5390305a  MultiDesk-v3.6.5-standard.apk
+e1dce237934037887e4fdd5b0802595f54b8b5f2079be20c7c418eaeb41e08c1  MultiDesk-v3.6.5-full.apk
+9714fd4aeb2b88b68178f530e77afadb6056715989b1772196df1edc5fd6dc43  MultiDesk-Offline-Source.zip
